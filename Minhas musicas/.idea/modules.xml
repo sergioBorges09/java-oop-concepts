@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/Minhas Musicas.iml" filepath="$PROJECT_DIR$/.idea/Minhas Musicas.iml" />
+      <module fileurl="file://$PROJECT_DIR$/br.com.alura.minhasmusicas/Modulos/Modulos.iml" filepath="$PROJECT_DIR$/br.com.alura.minhasmusicas/Modulos/Modulos.iml" />
+      <module fileurl="file://$PROJECT_DIR$/br.com.alura.minhasmusicas/br.com.alura.minhasmusicas.iml" filepath="$PROJECT_DIR$/br.com.alura.minhasmusicas/br.com.alura.minhasmusicas.iml" />
+      <module fileurl="file://$PROJECT_DIR$/br.com.alura.minhasmusicas/principal/principal.iml" filepath="$PROJECT_DIR$/br.com.alura.minhasmusicas/principal/principal.iml" />
+    </modules>
+  </component>
+</project>
