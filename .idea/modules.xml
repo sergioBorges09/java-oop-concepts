@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Aplicando a orientação a objetos.iml" filepath="$PROJECT_DIR$/Aplicando a orientação a objetos.iml" />
+      <module fileurl="file://$PROJECT_DIR$/interfaces-atividades/atv1/atv1.iml" filepath="$PROJECT_DIR$/interfaces-atividades/atv1/atv1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/interfaces-atividades/atv2/atv2.iml" filepath="$PROJECT_DIR$/interfaces-atividades/atv2/atv2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/herancas-atividades/atv_1/atv_1.iml" filepath="$PROJECT_DIR$/herancas-atividades/atv_1/atv_1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/herancas-atividades/atv_2/atv_2.iml" filepath="$PROJECT_DIR$/herancas-atividades/atv_2/atv_2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/herancas-atividades/atv_3/atv_3.iml" filepath="$PROJECT_DIR$/herancas-atividades/atv_3/atv_3.iml" />
+      <module fileurl="file://$PROJECT_DIR$/herancas-atividades/herancas-atividades.iml" filepath="$PROJECT_DIR$/herancas-atividades/herancas-atividades.iml" />
+      <module fileurl="file://$PROJECT_DIR$/interfaces-atividades/interfaces.iml" filepath="$PROJECT_DIR$/interfaces-atividades/interfaces.iml" />
+      <module fileurl="file://$PROJECT_DIR$/treinamento-Aluno-getSet/treinamento-Aluno-getSet.iml" filepath="$PROJECT_DIR$/treinamento-Aluno-getSet/treinamento-Aluno-getSet.iml" />
+      <module fileurl="file://$PROJECT_DIR$/treinamento-ContaBancaria/treinamento-ContaBancaria.iml" filepath="$PROJECT_DIR$/treinamento-ContaBancaria/treinamento-ContaBancaria.iml" />
+      <module fileurl="file://$PROJECT_DIR$/treinamento-Pessoa/treinamento-Pessoa.iml" filepath="$PROJECT_DIR$/treinamento-Pessoa/treinamento-Pessoa.iml" />
+      <module fileurl="file://$PROJECT_DIR$/treinamento-Produto/treinamento-Produto.iml" filepath="$PROJECT_DIR$/treinamento-Produto/treinamento-Produto.iml" />
+      <module fileurl="file://$PROJECT_DIR$/treinando-Aluno/treinando-Aluno.iml" filepath="$PROJECT_DIR$/treinando-Aluno/treinando-Aluno.iml" />
+      <module fileurl="file://$PROJECT_DIR$/treinando-Carro/treinando-Carro.iml" filepath="$PROJECT_DIR$/treinando-Carro/treinando-Carro.iml" />
+      <module fileurl="file://$PROJECT_DIR$/treinando-Musica/treinando-Musica.iml" filepath="$PROJECT_DIR$/treinando-Musica/treinando-Musica.iml" />
+    </modules>
+  </component>
+</project>
